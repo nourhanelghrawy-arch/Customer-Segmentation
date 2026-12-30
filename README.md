@@ -96,3 +96,6 @@ the data folder, then run customer_segmentation.ipynb.
 The project successfully identified five customer
 segments and provides an interactive application
 for customer segmentation and business analytics.
+## Live Demo
+
+[Open Customer Segmentation App](https://customer-segmentation-nourhan.streamlit.app)
